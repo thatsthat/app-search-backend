@@ -1,0 +1,24 @@
+{
+  "name": "app-store-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "db:migrate": "tsx src/migrate.ts",
+    "db:alter": "tsx src/alter.ts",
+    "merge": "tsx src/merge.ts",
+    "unmerge": "tsx src/unmerge.ts",
+    "scrape": "tsx src/scrape.ts"
+  },
+  "dependencies": {
+    "app-store-scraper": "^0.18.0",
+    "dotenv": "^16.4.5",
+    "google-play-scraper": "^10.1.2",
+    "pg": "^8.13.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
